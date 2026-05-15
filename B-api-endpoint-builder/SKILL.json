@@ -1,0 +1,22 @@
+{
+  "name": "api-endpoint-builder",
+  "description": "Builds production-ready REST API endpoints with validation, error handling, authentication, and documentation. Follows best practices for security and scalability.",
+  "version": "1.0.0",
+  "contextFileName": "SKILL.md",
+  "tags": [
+    "auth",
+    "authentication",
+    "best",
+    "best practices",
+    "best practices for security and scalability",
+    "builds production-ready rest api endpoints",
+    "documentation",
+    "ecur",
+    "err",
+    "error handling",
+    "production",
+    "validation"
+  ],
+  "category": "Specialized_Tools_Utilities",
+  "domain": "Specialized_Tools_Utilities"
+}

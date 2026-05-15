@@ -1,0 +1,16 @@
+{
+    "name": "skills-ai-prompting-builder",
+    "description": "Prompt engineering: advanced prompt techniques, context management, compression, and fine-tuning prompts",
+    "version": "1.0.0",
+    "contextFileName": "SKILL.md",
+    "tags": [
+        "advanced prompt techniques",
+        "compression",
+        "context management",
+        "echn",
+        "fine-tuning prompts",
+        "nce",
+        "prompt engineering",
+        "que"
+    ]
+}

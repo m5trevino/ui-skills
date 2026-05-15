@@ -1,0 +1,17 @@
+{
+    "name":  "skills-design-ui-ux",
+    "main_hub":  "design",
+    "sub_hub":  "ui-ux",
+    "description":  "UI/UX design: interface design, wireframes, design systems, accessibility, and interaction patterns",
+    "skill_count":  126,
+    "src_count":  21,
+    "top_triggers":  [
+                         null
+                     ],
+    "generated_at":  "2026-03-28T17:09:44+02:00",
+    "files":  {
+                  "skill":  "SKILL.md",
+                  "index":  "skills-index.json",
+                  "catalog":  "skills-catalog.csv"
+              }
+}
